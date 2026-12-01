@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/phpscan-demo.svg" alt="phpscan terminal demo: verdict VULNERABLE for PHP 8.3.20, fixed in 8.3.36" width="720"></p>
+
 # phpscan — free open-source PHP vulnerability scanner
 
 **Is your PHP version vulnerable to php2shell?** phpscan is a
