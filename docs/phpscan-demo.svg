@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="536" viewBox="0 0 1280 536" font-family="DejaVu Sans Mono,Menlo,Consolas,monospace" font-size="26">
+<rect width="1280" height="536" rx="10" fill="#0d1117"/><rect width="1280" height="44" rx="10" fill="#1e242c"/>
+<circle cx="28" cy="22" r="8" fill="#ff5f56"/><circle cx="56" cy="22" r="8" fill="#ffbd2e"/><circle cx="84" cy="22" r="8" fill="#27c93f"/>
+<text x="30" y="90" fill="#e6edf3" xml:space="preserve">$ pip install phpscan</text>
+<text x="30" y="128" fill="#e6edf3" xml:space="preserve">$ phpscan https://your-site.com</text>
+<text x="30" y="166" fill="#e6edf3" xml:space="preserve"></text>
+<text x="30" y="204" fill="#8be9c8" xml:space="preserve">  php_version : 8.3.20   (from X-Powered-By)</text>
+<text x="30" y="242" fill="#ff6e6e" xml:space="preserve">  verdict     : VULNERABLE</text>
+<text x="30" y="280" fill="#8be9c8" xml:space="preserve">  advisory    : php2shell  CVE-2026-109618 / CVE-2026-109619</text>
+<text x="30" y="318" fill="#8be9c8" xml:space="preserve">  fixed in    : 8.3.36</text>
+<text x="30" y="356" fill="#e6edf3" xml:space="preserve"></text>
+<text x="30" y="394" fill="#e6edf3" xml:space="preserve">$ echo $?</text>
+<text x="30" y="432" fill="#e6edf3" xml:space="preserve">1</text>
+<text x="30" y="470" fill="#e6edf3" xml:space="preserve"></text>
+<text x="30" y="508" fill="#7d8c96" xml:space="preserve">abridged from the JSON output, local test fixture. No exploit probes.</text>
+</svg>
